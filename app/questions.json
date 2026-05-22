@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "question": "Walk me through your transition into product management. Specifically — what made you decide your previous path wasn't going to get you where you wanted to go?",
+    "tip": "Don't apologize for your prior path. Frame the pivot as a sharpening of judgment, not an escape. Be concrete about the moment you knew.",
+    "category": "transition-story"
+  },
+  {
+    "id": 2,
+    "question": "What's the most relevant thing you've done in the last 12 months that proves you can ship product, not just have opinions about it?",
+    "tip": "Lead with a shipped artifact — a feature, prototype, internal tool, side project. Vague enthusiasm reads as a red flag here.",
+    "category": "transition-story"
+  },
+  {
+    "id": 3,
+    "question": "Other candidates we're seeing have 5+ years of PM experience at top companies. Why should we take a chance on you instead?",
+    "tip": "Acknowledge the asymmetry directly. Then name the specific edge your non-traditional path gives you. Don't hedge.",
+    "category": "transition-story"
+  },
+  {
+    "id": 4,
+    "question": "What's the most uncomfortable truth you've had to confront about yourself while pivoting into PM?",
+    "tip": "Pick something real. Self-aware candidates land this; rehearsed ones get exposed in the follow-up question.",
+    "category": "transition-story"
+  },
+  {
+    "id": 5,
+    "question": "Pick a feature you use every day. Tell me what you'd kill, what you'd double down on, and why the team that built it probably disagrees with you.",
+    "tip": "Show you can hold two perspectives at once. Naming why the team would disagree is the whole test.",
+    "category": "strengths"
+  },
+  {
+    "id": 6,
+    "question": "Describe a time you made a call with incomplete data and were right. Now describe one where you were wrong. Which one taught you more?",
+    "tip": "Be specific about the data you had vs. didn't. The 'wrong' story usually has more signal — lean into it.",
+    "category": "strengths"
+  },
+  {
+    "id": 7,
+    "question": "What's a skill you have that doesn't show up on your resume but is the reason you'll be good at this job?",
+    "tip": "Pick something unteachable. Pattern recognition, taste, stakeholder reading. Then prove it with a story.",
+    "category": "strengths"
+  },
+  {
+    "id": 8,
+    "question": "You don't have authority over engineering or design, but you're accountable for the outcome. Tell me about a time you got people to do something they initially didn't want to do.",
+    "tip": "Don't say 'I built consensus' — that's a tell. Describe the actual mechanics: what you offered, what you traded, what you sacrificed.",
+    "category": "leadership"
+  },
+  {
+    "id": 9,
+    "question": "Your engineering lead tells you the feature you spec'd will take 6 weeks instead of 2. The CEO promised the customer 2. What do you do in the next hour?",
+    "tip": "Resist the urge to escalate or split the difference. Strong PMs reframe the question before answering it.",
+    "category": "leadership"
+  },
+  {
+    "id": 10,
+    "question": "Tell me about a time you killed a project that other people wanted to keep alive. How did you make the decision, and what did you say to the team?",
+    "tip": "Decisive PMs ship; ruthless PMs un-ship. The story is in how you handled the people, not the spreadsheet.",
+    "category": "leadership"
+  },
+  {
+    "id": 11,
+    "question": "You inherit a team where morale is low and the roadmap is incoherent. Your first 30 days — walk me through them.",
+    "tip": "Don't reorganize before you understand. Spend the first half listening, the second half making one visible, correct call.",
+    "category": "leadership"
+  },
+  {
+    "id": 12,
+    "question": "Tell me about the worst product decision you've ever made or supported. Not the most embarrassing — the most consequential.",
+    "tip": "If your story has a tidy lesson at the end, pick a different one. Real failure stories are still uncomfortable to tell.",
+    "category": "failure"
+  },
+  {
+    "id": 13,
+    "question": "Describe a time you shipped something users didn't want. How long did it take you to admit it, and what did the admission cost you?",
+    "tip": "The interviewer is measuring lag time between data and decision. Be honest about how long you held on.",
+    "category": "failure"
+  },
+  {
+    "id": 14,
+    "question": "What's a piece of feedback you got that you initially rejected and later realized was right? What changed your mind?",
+    "tip": "Avoid feedback about 'communication' or 'visibility' — too generic. Pick something specific about your judgment.",
+    "category": "failure"
+  },
+  {
+    "id": 15,
+    "question": "Why product management, and why now? Don't tell me what excites you about the field — tell me what you'd give up to do this.",
+    "tip": "Anyone can list what they love. Naming the trade-off shows you've actually thought about it. Be concrete about the cost.",
+    "category": "motivation"
+  },
+  {
+    "id": 16,
+    "question": "What's a problem in this industry that keeps you up at night? Why isn't anyone solving it well?",
+    "tip": "Pick a problem you'd still care about if no one were watching. The 'why isn't anyone solving it' is the harder half.",
+    "category": "motivation"
+  },
+  {
+    "id": 17,
+    "question": "Five years from now, what's true about your career that isn't true today? And what's the one decision in the next 12 months that determines whether you get there?",
+    "tip": "Specific futures land. Vague ones get probed. Name a title, a domain, or a level of impact — then back it up.",
+    "category": "motivation"
+  },
+  {
+    "id": 18,
+    "question": "Describe the kind of manager you do your best work under. Now describe the one you've struggled with the most. What does that say about you?",
+    "tip": "The last part is the whole test. Self-aware answers connect a preference to a weakness, not just a style.",
+    "category": "culture-fit"
+  },
+  {
+    "id": 19,
+    "question": "When you disagree with the most senior person in the room, what's your actual move? Walk me through the last time it happened.",
+    "tip": "Don't say 'I push back respectfully.' Describe the actual sentence you said and what happened in the next 60 seconds.",
+    "category": "culture-fit"
+  },
+  {
+    "id": 20,
+    "question": "What kind of team do you make worse? Be specific.",
+    "tip": "This is the question that separates rehearsed candidates from real ones. Strong answer = a real anti-pattern with a real example.",
+    "category": "culture-fit"
+  }
+]
